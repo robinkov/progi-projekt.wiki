@@ -27,6 +27,13 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka** i zaduže
 * * prezentiran dosadasnji napredak aplikacije i dokumentacije
 * * dogovoreno preformatiranje funkcionalnih i nefunkcionalnih zahtjeva
 
+4. sastanak
+* Datum: 14. studeni 2025.
+* Prisustvovali: R.Kovačić, L.Krivski, L.Kozić, M.Mikulčić, R.Matek, J.Bušelić, L.Jurjević
+* Teme sastanka:
+* * prezentirane trenutne funkcionalnosti aplikacije te trenutni napredak sa dokumentacijom
+* * dobivene povratne informacije sa područjima za poboljšanje i dodavanje
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
