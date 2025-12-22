@@ -54,34 +54,36 @@ _**Kontinuirano osvježavanje**_
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
-
-
+ | Stavka                         | Kovačić | Kozić | Krivski | Jurjević | Matek | Bušelić | Mikulčić |
+|--------------------------------|----------|-------|---------|----------|-------|---------|----------|
+| Upravljanje projektom          |    10    |  3    |    3    |    3     |   3   |    3    |    5     |
+| Opis projektnog zadatka        |    2     |  0    |    0    |    0     |   0   |    0    |    2     |
+| Funkcionalni zahtjevi          |    0     |  0    |    0    |    0     |   0   |    0    |    4     |
+| Opis pojedinih obrazaca        |    0     |  0    |    0    |    0     |   0   |    0    |    4     |
+| Dijagram obrazaca              |    0     |  0    |    0    |    0     |   0   |    0    |    3     |
+| Sekvencijski dijagrami         |    0     |  5    |    0    |    0     |   0   |    0    |    2     |
+| Opis ostalih zahtjeva          |    0     |  0    |    0    |    0     |   0   |    0    |    1     |
+| Arhitektura i dizajn sustava   |    0     |  3    |    0    |    0     |   0   |    0    |    3     |
+| Baza podataka                  |    0     |  0    |    0    |    7     |   0   |    0    |    0     |
+| Dijagram razreda               |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Dijagram stanja                |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Dijagram aktivnosti            |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Dijagram komponenti            |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Korištene tehnologije i alati  |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Ispitivanje programskog rješenja |    0     |  0    |    7    |    0     |   0   |    0    |    0     |
+| Dijagram razmještaja           |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Upute za puštanje u pogon      |    4     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Dnevnik sastajanja             |    0     |  0.5    |    0    |    0     |   0   |    0    |    1     |
+| Zaključak i budući rad         |    0     |  0    |    0    |    0     |   0   |    0    |    0    |
+| Popis literature               |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Izrada početne stranice        |    8     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Dizajn web stranica            |    0     |  6    |    0    |    0     |   0   |    0    |    0     |
+| Izrada baze podataka           |    0     |  0    |    0    |    2     |   0   |    0    |    0     |
+| Frontend                       |    30    |  0    |    5    |    0     |   5   |    0    |    0     |
+| Spajanje s bazom podataka      |    0     |  0    |    0    |    1     |   1   |    1    |    0     |
+| Backend                        |    0     |  0    |    0    |    0     |   20  |   20    |    0     |
+| Deploy                         |    10    |  0    |    0    |    0     |   0   |    0    |    0     |
+| Izrada prezentacije projekta   |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 # Dijagram pregleda promjena 
 
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
