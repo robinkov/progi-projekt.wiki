@@ -8,31 +8,38 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka** i zaduže
 * Datum: 10. listopada 2025.
 * Prisustvovali: R.Kovačić, L.Krivski, L.Kozić, M.Mikulčić, R.Matek, J.Bušelić, L.Jurjević
 * Tema sastanka: 
-* * utvđenje teme Clayplay te opisivanje funkcijskih zahtjeva
-* * izrada github projekta
-* * dogovoren voditelj tima
+  * utvđenje teme Clayplay te opisivanje funkcijskih zahtjeva
+  * izrada github projekta
+  * dogovoren voditelj tima
 
 2. sastanak
 * Datum: 17. listopada 2025.
 * Prisustvovali: R.Kovačić
 * Teme sastanka:
-* * detaljno opisani funkcijski i nefunkcijski zahtjevi
-* * dogovoreno ime tima
-* * objašnjen način individualnog ocjenjivanja
+  * detaljno opisani funkcijski i nefunkcijski zahtjevi
+  * dogovoreno ime tima
+  * objašnjen način individualnog ocjenjivanja
 
 3. sastanak
 * Datum: 31. listopada 2025.
 * Prisustvovali: R.Kovačić, L.Krivski, L.Kozić, M.Mikulčić, R.Matek, J.Bušelić, L.Jurjević
 * Teme sastanka:
-* * prezentiran dosadasnji napredak aplikacije i dokumentacije
-* * dogovoreno preformatiranje funkcionalnih i nefunkcionalnih zahtjeva
+  * prezentiran dosadasnji napredak aplikacije i dokumentacije
+  * dogovoreno preformatiranje funkcionalnih i nefunkcionalnih zahtjeva
 
 4. sastanak
 * Datum: 14. studeni 2025.
 * Prisustvovali: R.Kovačić, L.Krivski, L.Kozić, M.Mikulčić, R.Matek, J.Bušelić, L.Jurjević
 * Teme sastanka:
-* * prezentirane trenutne funkcionalnosti aplikacije te trenutni napredak sa dokumentacijom
-* * dobivene povratne informacije sa područjima za poboljšanje i dodavanje
+  * prezentirane trenutne funkcionalnosti aplikacije te trenutni napredak sa dokumentacijom
+  * dobivene povratne informacije sa područjima za poboljšanje i dodavanje
+
+5. sastanak 
+* Datum: 12. prosinca 2025.
+* Prisustvovali: R.Kovačić, L.Krivski
+* Teme sastanka:
+  * dobivene povratne informacije o drugom krugu ocjenjivanja i načinu testiranja aplikacije
+
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
