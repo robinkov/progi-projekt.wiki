@@ -56,11 +56,11 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
  | Stavka                         | Kovačić | Kozić | Krivski | Jurjević | Matek | Bušelić | Mikulčić |
 |--------------------------------|----------|-------|---------|----------|-------|---------|----------|
-| Upravljanje projektom          |    10    |  3    |    3    |    3     |   3   |    3    |    5     |
+| Upravljanje projektom          |    10    |  3    |    7,5    |    3     |   3   |    3    |    5     |
 | Opis projektnog zadatka        |    2     |  0    |    0    |    0     |   0   |    0    |    2     |
-| Funkcionalni zahtjevi          |    0     |  0    |    0    |    0     |   0   |    0    |    4     |
+| Funkcionalni zahtjevi          |    0     |  0    |    2    |    0     |   0   |    0    |    4     |
 | Opis pojedinih obrazaca        |    0     |  0    |    0    |    0     |   0   |    0    |    4     |
-| Dijagram obrazaca              |    0     |  0    |    0    |    0     |   0   |    0    |    3     |
+| Dijagram obrazaca              |    0     |  0    |    5    |    0     |   0   |    0    |    3     |
 | Sekvencijski dijagrami         |    0     |  5    |    0    |    0     |   0   |    0    |    2     |
 | Opis ostalih zahtjeva          |    0     |  0    |    0    |    0     |   0   |    0    |    1     |
 | Arhitektura i dizajn sustava   |    0     |  3    |    0    |    0     |   0   |    0    |    3     |
@@ -70,16 +70,16 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram aktivnosti            |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Dijagram komponenti            |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Korištene tehnologije i alati  |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
-| Ispitivanje programskog rješenja |    0     |  0    |    7    |    0     |   0   |    0    |    0     |
+| Ispitivanje programskog rješenja |    0     |  0    |    2    |    0     |   0   |    0    |    0     |
 | Dijagram razmještaja           |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Upute za puštanje u pogon      |    4     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Dnevnik sastajanja             |    0     |  0.5    |    0    |    0     |   0   |    0    |    1     |
 | Zaključak i budući rad         |    0     |  0    |    0    |    0     |   0   |    0    |    0    |
 | Popis literature               |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Izrada početne stranice        |    8     |  0    |    0    |    0     |   0   |    0    |    0     |
-| Dizajn web stranica            |    0     |  6    |    0    |    0     |   0   |    0    |    0     |
+| Dizajn web stranica            |    0     |  6    |    9    |    0     |   0   |    0    |    0     |
 | Izrada baze podataka           |    0     |  0    |    0    |    2     |   0   |    0    |    0     |
-| Frontend                       |    30    |  0    |    5    |    0     |   5   |    0    |    0     |
+| Frontend                       |    30    |  0    |    14    |    0     |   5   |    0    |    0     |
 | Spajanje s bazom podataka      |    0     |  0    |    0    |    1     |   1   |    1    |    0     |
 | Backend                        |    0     |  0    |    0    |    0     |   20  |   20    |    0     |
 | Deploy                         |    10    |  0    |    0    |    0     |   0   |    0    |    0     |
