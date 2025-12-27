@@ -7,6 +7,8 @@
 |  0.5 | Promijenjene neke klasifikacije i dokumentacijski zahtjevi spojeni u jednu točku | Marin Mikulčić | 27.10.2025 |
 |  0.6 | Dodano još dionika i aktora | Leon Krivski | 11.11.2025 |
 |  0.7 | Kloniran repozitorij profesora Sruk | Marin Mikulčić | 13.11.2025 |
+|  0.8 | Prepravljeni obrasci uporabe te opisi funkcionalnosti | Josip Bušelić, Leon Krivski | 14.11.2025 |
+|  0.9 | Napravljeni sekvencijski dijagrami te detaljno napisani opisi njihove funkcionalnosti | Lucija Kozić, Marin Mikulčić | 14.11.2025 |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
