@@ -69,14 +69,14 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram stanja                |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Dijagram aktivnosti            |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Dijagram komponenti            |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
-| Korištene tehnologije i alati  |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Korištene tehnologije i alati  |    0     |  0    |    0    |    0     |   0   |    0    |    2     |
 | Ispitivanje programskog rješenja |    0     |  0    |    2    |    0     |   0   |    0    |    0     |
 | Dijagram razmještaja           |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Upute za puštanje u pogon      |    4     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Dnevnik sastajanja             |    0     |  0.5    |    0    |    0     |   0   |    0    |    1     |
 | Zaključak i budući rad         |    0     |  0    |    0    |    0     |   0   |    0    |    0    |
 | Popis literature               |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
-| Izrada početne stranice        |    8     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Izrada početne stranice        |    8     |  0    |    0    |    0     |   0   |    0    |    1     |
 | Dizajn web stranica            |    0     |  6    |    9    |    0     |   0   |    0    |    0     |
 | Izrada baze podataka           |    0     |  0    |    0    |    2     |   0   |    0    |    0     |
 | Frontend                       |    30    |  0    |    17    |    0     |   5   |    0    |    0     |
