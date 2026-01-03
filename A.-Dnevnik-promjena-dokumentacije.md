@@ -11,6 +11,7 @@
 |  0.9 | Napravljeni sekvencijski dijagrami te detaljno napisani opisi njihove funkcionalnosti | Lucija Kozić, Marin Mikulčić | 14.11.2025. |
 |  1.0 | Dodani dijagrami baze podataka te tablice koje opisuju bazu podataka, dodan dijagram razreda s detaljnim opisom | Lovre Jurjević | 14.11.2025. |
 |  1.1 | Ažuriran opis arhitekture, nadodana skica arhitekture i dijagram visoke razine | Marin Mikulčić | 14.11.2025. |
+|  1.2 | Ažuriran README.md, nadodani funkcijski i nefunkcijski zahtjevi | Lucija Kozić | 3.1.2026. |
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
 > Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
