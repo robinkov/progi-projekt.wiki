@@ -68,10 +68,10 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram razreda               |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Dijagram stanja                |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Dijagram aktivnosti            |    0     |  6    |    0    |    0     |   0   |    0    |    0     |
-| Dijagram komponenti            |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Dijagram komponenti            |    0     |  2    |    0    |    0     |   0   |    0    |    0     |
 | Korištene tehnologije i alati  |    0     |  0    |    0    |    0     |   0   |    0    |    2     |
 | Ispitivanje programskog rješenja |    0     |  0    |    18,5    |    0     |   0   |    0    |    0     |
-| Dijagram razmještaja           |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Dijagram razmještaja           |    0     |  2    |    0    |    0     |   0   |    0    |    0     |
 | Upute za puštanje u pogon      |    4     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Dnevnik sastajanja             |    0     |  0.5    |    0    |    0     |   0   |    0    |    1     |
 | Zaključak i budući rad         |    0     |  0    |    0    |    0     |   0   |    0    |    0    |
