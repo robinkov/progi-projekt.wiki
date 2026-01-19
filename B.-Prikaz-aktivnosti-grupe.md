@@ -40,6 +40,22 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka** i zaduže
 * Teme sastanka:
   * dobivene povratne informacije o drugom krugu ocjenjivanja i načinu testiranja aplikacije
 
+6. sastanak 
+* Datum: 9. siječnja 2026.
+* Prisustvovali: R.Kovačić, L.Kozić
+* Teme sastanka:
+  * dobivene povratne informacije o servisu za plaćanje (PayPal) 
+  * dobivene povratne informacije o dijagramu stanja i dijagramu aktivnosti
+
+7. sastanak 
+* Datum: 16. siječnja 2026.
+* Prisustvovali: R.Kovačić, L.Krivski, L.Kozić, M.Mikulčić, R.Matek, J.Bušelić, L.Jurjević
+* Teme sastanka:
+  * predstavljena alfa verzija 
+  * dobivene informacije o dijagramu razmještaja i dijagramu komponenti
+  * definirane potrebne promjene u dokumentaciji
+
+
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
@@ -65,16 +81,16 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Opis ostalih zahtjeva          |    0     |  0    |    0    |    0     |   0   |    0    |    1     |
 | Arhitektura i dizajn sustava   |    0     |  3    |    0    |    0     |   0   |    0    |    3     |
 | Baza podataka                  |    0     |  0    |    5,5    |    7     |   0   |    0    |    0     |
-| Dijagram razreda               |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Dijagram razreda               |    0     |  1    |    0    |    0     |   0   |    0    |    0     |
 | Dijagram stanja                |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Dijagram aktivnosti            |    0     |  6    |    0    |    0     |   0   |    0    |    0     |
 | Dijagram komponenti            |    0     |  2    |    0    |    0     |   0   |    0    |    0     |
-| Korištene tehnologije i alati  |    0     |  0    |    0    |    0     |   0   |    0    |    2     |
+| Korištene tehnologije i alati  |    0     |  0.5    |    0    |    0     |   0   |    0    |    2     |
 | Ispitivanje programskog rješenja |    0     |  0    |    18,5    |    0     |   0   |    0    |    0     |
 | Dijagram razmještaja           |    0     |  2    |    0    |    0     |   0   |    0    |    0     |
 | Upute za puštanje u pogon      |    4     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Dnevnik sastajanja             |    0     |  0.5    |    0    |    0     |   0   |    0    |    1     |
-| Zaključak i budući rad         |    0     |  0    |    0    |    0     |   0   |    0    |    0    |
+| Zaključak i budući rad         |    0     |  1    |    0    |    0     |   0   |    0    |    0    |
 | Popis literature               |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Izrada početne stranice        |    8     |  0    |    0    |    0     |   0   |    0    |    1     |
 | Dizajn web stranica            |    0     |  6    |    9    |    0     |   0   |    0    |    0     |
