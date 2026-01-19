@@ -55,6 +55,11 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka** i zaduže
   * dobivene informacije o dijagramu razmještaja i dijagramu komponenti
   * definirane potrebne promjene u dokumentaciji
 
+8. sastanak 
+* Datum: 19. siječnja 2026.
+* Prisustvovali: R.Kovačić, L.Kozić, M.Mikulčić
+* Teme sastanka:
+  * ujednačavanje dokumentacije i implementacije
 
 
 # Plan rada
