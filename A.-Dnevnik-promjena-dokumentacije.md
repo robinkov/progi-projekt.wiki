@@ -18,6 +18,7 @@
 |  1.6 | Dokumentirani ispitni slučajevi | Leon Krivski | 14.1.2026. |
 |  1.7 | Popravljen README.md | Lucija Kozić | 19.1.2026. |
 |  1.8 | Napisan zaključak i budući rad | Marin Mikulčić | 19.1.2026. |
+|  1.8 | Uređena i nadopunjena wiki stranica 7. Alati (TODO: Alati za razmještaj, Cloud platforma) | Leon Krivski | 20.1.2026. |
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
 
