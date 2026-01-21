@@ -114,8 +114,8 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+Tijekom razvoja web aplikacije ClayPlay, tim se suočio s nekoliko ključnih izazova. Jedan od glavnih izazova bio je usklađivanje rasporeda i dostupnosti članova tima, što je u određenim fazama rezultiralo sporijim napretkom i kašnjenjem u implementaciji pojedinih funkcionalnosti. Osim organizacijskih poteškoća, pojavili su se i tehnički izazovi vezani uz integraciju vanjskih servisa, posebice u području autentifikacije korisnika i povezivanja s bazom podataka, kao i prilagodbu frontenda i backenda zajedničkoj arhitekturi sustava.
+
+Navedeni izazovi riješeni su boljom podjelom zadataka unutar tima, jasnijim definiranjem odgovornosti te kontinuiranom komunikacijom među članovima. Tehnički problemi rješavani su postupnim pristupom, testiranjem pojedinih modula te korištenjem službene dokumentacije korištenih tehnologija. Kroz proces rješavanja problema, tim je stekao vrijedna praktična znanja o razvoju web aplikacija, timskom radu i integraciji vanjskih servisa, što je značajno doprinijelo kvaliteti konačnog rješenja i profesionalnom razvoju svih članova tima.
 
 
