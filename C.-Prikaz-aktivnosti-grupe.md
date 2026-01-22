@@ -89,7 +89,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Korištene tehnologije i alati  |    0     |  0.5    |    1    |    0     |   0   |    0    |    2     |
 | Ispitivanje programskog rješenja |    0     |  0    |    18,5    |    0     |   0   |    0    |    0     |
 | Dijagram razmještaja           |    0     |  3    |    0    |    0     |   0   |    0    |    0     |
-| Upute za puštanje u pogon      |    4     |  0.5    |    0    |    0     |   0   |    0    |    0     |
+| Upute za puštanje u pogon      |    4     |  0.5    |    0,5    |    0     |   0   |    0    |    0     |
 | Dnevnik sastajanja             |    0     |  1    |    0    |    0     |   0   |    0    |    1     |
 | Zaključak i budući rad         |    0     |  1    |    0    |    0     |   0   |    0    |    0    |
 | Popis literature               |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
@@ -100,7 +100,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Spajanje s bazom podataka      |    0     |  0    |    0    |    1     |   1   |    1    |    0     |
 | Backend                        |    0     |  0    |    3,5    |    0     |   20  |   20    |    0     |
 | Deploy                         |    10    |  0    |    0    |    0     |   0   |    0    |    0     |
-| Izrada prezentacije projekta   |    0     |  3    |    0    |    0     |   0   |    0    |    0     |
+| Izrada prezentacije projekta   |    0     |  3    |    0,5    |    0     |   0   |    0    |    0     |
 # Dijagram pregleda promjena 
 
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
