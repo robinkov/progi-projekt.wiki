@@ -81,13 +81,13 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Sekvencijski dijagrami         |    0     |  10    |    0    |    0     |   0   |    0    |    2     |
 | Opis ostalih zahtjeva          |    0     |  0    |    0    |    0     |   0   |    0    |    1     |
 | Arhitektura i dizajn sustava   |    0     |  3    |    0    |    0     |   0   |    0    |    3     |
-| Baza podataka                  |    0     |  0    |    5,5    |    7     |   0   |    0    |    0     |
+| Baza podataka                  |    0     |  0    |    5    |    7     |   0   |    0    |    0     |
 | Dijagram razreda               |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Dijagram stanja                |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
 | Dijagram aktivnosti            |    0     |  6    |    0    |    0     |   0   |    0    |    0     |
 | Dijagram komponenti            |    0     |  4    |    0    |    0     |   0   |    0    |    0     |
 | Korištene tehnologije i alati  |    0     |  0.5    |    1    |    0     |   0   |    0    |    2     |
-| Ispitivanje programskog rješenja |    0     |  0    |    18,5    |    0     |   0   |    0    |    0     |
+| Ispitivanje programskog rješenja |    0     |  0    |    18    |    0     |   0   |    0    |    0     |
 | Dijagram razmještaja           |    0     |  3    |    0    |    0     |   0   |    0    |    0     |
 | Upute za puštanje u pogon      |    4     |  0.5    |    0,5    |    0     |   0   |    0    |    0     |
 | Dnevnik sastajanja             |    0     |  1    |    0    |    0     |   0   |    0    |    1     |
@@ -96,9 +96,9 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Izrada početne stranice        |    8     |  0    |    0    |    0     |   0   |    0    |    1     |
 | Dizajn web stranica            |    0     |  6    |    9    |    0     |   0   |    0    |    0     |
 | Izrada baze podataka           |    0     |  0    |    0    |    2     |   0   |    0    |    0     |
-| Frontend                       |    30    |  0    |    28,5    |    0     |   5   |    0    |    0     |
+| Frontend                       |    30    |  0    |    29    |    0     |   5   |    0    |    0     |
 | Spajanje s bazom podataka      |    0     |  0    |    0    |    1     |   1   |    1    |    0     |
-| Backend                        |    0     |  0    |    3,5    |    0     |   20  |   20    |    0     |
+| Backend                        |    0     |  0    |    4    |    0     |   20  |   20    |    0     |
 | Deploy                         |    10    |  0    |    0    |    0     |   0   |    0    |    0     |
 | Izrada prezentacije projekta   |    0     |  3    |    0,5    |    0     |   0   |    0    |    0     |
 # Dijagram pregleda promjena 
