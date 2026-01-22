@@ -21,4 +21,5 @@
 |  1.9 | Uređena i nadopunjena wiki stranica 7. Alati (TODO: Alati za razmještaj, Cloud platforma) | Leon Krivski | 20.1.2026. |
 |  2.0 | Napravljeni novi sekvencijski dijagrami i njihovi opisi | Lucija Kozić | 20.1.2026. |
 |  2.1 | Ispravljen dijagram komponenata i dijagram razmještaja | Lucija Kozić | 21.1.2026. |
+|  2.2 | završena sekcija 8. Upute za puštanje u pogon | Leon Krivski | 22.1.2026. |
 
