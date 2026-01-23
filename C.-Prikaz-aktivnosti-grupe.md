@@ -64,7 +64,7 @@
 **Legenda:** ● = aktivna aktivnost u tom tjednu  
 **Članovi tima:**  
 - **JB** – Josip Bušelić (backend)
-- **LJ** – Lovre Jurjević (baza podataka, frontend)  
+- **LJ** – Lovre Jurjević (baza podataka, backend)  
 - **RK** – Robin Kovačić (frontend)  
 - **LK** – Lucija Kozić (UI/UX dizajn, dokumentacija)  
 - **KL** – Leon Krivski (testiranje, frontend)
