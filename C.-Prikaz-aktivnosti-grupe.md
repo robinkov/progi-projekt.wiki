@@ -135,7 +135,8 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Izrada prezentacije projekta   |    0     |  3    |    0,5    |    0     |   0   |    0    |    0     |
 # Dijagram pregleda promjena 
 
-<img width="865" height="886" alt="image" src="https://github.com/user-attachments/assets/679556c9-1d25-415a-9ea5-1a38300af027" />
+<img width="860" height="883" alt="Screenshot 2026-01-23 213155" src="https://github.com/user-attachments/assets/4a504368-6c2b-483b-b4f4-111cf921abe6" />
+
 
 
 # Kjučni izazovi i rješenja
