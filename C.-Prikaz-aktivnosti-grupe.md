@@ -83,7 +83,7 @@
 | Kreiranje i uređivanje radionica |   |   |   |   |   | ● | ● | ● |   |    |    |    |    |    |    |    | JB, RM, LJ |
 | Rezervacija radionica |   |   |   |   |   |   | ● | ● | ● |    |    |    |    |    |    |    | RM, LJ |
 | Pregled i odobravanje prijava (admin) |   |   |   |   |   |   |   | ● | ● |    |    |    |    |    |    |    | LJ |
-| Frontend osnovne stranice i navigacija |   |   |   |   |   | ● | ● | ● |   |    |    |    |    |    |    |  | RK, LK |
+| Frontend osnovne stranice i navigacija |   |   |   |   |   | ● | ● | ● |   |    |    |    |    |    |    |  | RK, KL |
 | Forum i diskusije |   |   |   |   |   |   |   |   | ● | ●  |    |    |    |    |    |    | LJ |
 | WebShop |   |   |   |   |   |   |   |   |   | ●  | ●  |    |    |    |    |  | KL |
 | Filtriranje proizvoda |   |   |   |   |   |   |   |   |   |    | ●  | ●  |    |    |    |  | KL |
