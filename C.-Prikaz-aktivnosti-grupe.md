@@ -61,7 +61,7 @@
 # Plan rada
 ## ClayPlay (16 tjedana, uključujući praznike)
 
-**Legenda:** ● = aktivna aktivnost u tom tjednu  
+**Legenda:** + = aktivna aktivnost u tom tjednu  
 **Članovi tima:**  
 - **JB** – Josip Bušelić (backend)
 - **LJ** – Lovre Jurjević (baza podataka, backend)  
@@ -73,27 +73,27 @@
 
 | Aktivnost / Tjedan | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | Članovi |
 |-------------------|---|---|---|---|---|---|---|---|---|----|----|----|----|----|----|----|---------|
-| Inicijalizacija projekta (README) | ● | ● |   |   |   |   |   |   |   |    |    |    |    |    |    |    | RK, MM, RM |
-| Dokumentacija |   | ● | ● |   |   |  ● |  ● |   |   |    |    |    |  ●  |  ●  |  ●  | ●  | MM, LK, RM |
-| Dizajn UI/UX | | ● | ●  |   |   |   |   |   |   |    |    |    |    |    |    |    | LK |
-| Postavljanje baze i Supabase integracija |   |   | ● | ● |   |   |   |   |   |    |    |    |    |    |    |    | LJ |
-| Autentikacija |   |   |   | ● | ● |   |   |   |   |    |    |    |    |    |    |    | RK, JB |
-| Uloge korisnika (admin, organizator, korisnik) |   |   |   |   | ● | ● |   |   |   |    |    |    |    |    |  ●   |  | RK |
-| Upravljanje profilom korisnika |   |   |   |   | ● | ● | ● |   |   |    |    |    |    |    |   ● |   | RK |
-| Kreiranje i uređivanje radionica |   |   |   |   |   | ● | ● | ● |   |    |    |    |    |    |    |    | JB, RM, LJ |
-| Rezervacija radionica |   |   |   |   |   |   | ● | ● | ● |    |    |    |    |    |    |    | RM, LJ |
-| Pregled i odobravanje prijava (admin) |   |   |   |   |   |   |   | ● | ● |    |    |    |    |    |    |    | LJ |
-| Frontend osnovne stranice i navigacija |   |   |   |   |   | ● | ● | ● |   |    |    |    |    |    |    |  | RK, KL |
-| Forum i diskusije |   |   |   |   |   |   |   |   | ● | ●  |    |    |    |    |    |    | LJ |
-| WebShop |   |   |   |   |   |   |   |   |   | ●  | ●  |    |    |    |    |  | KL |
-| Filtriranje proizvoda |   |   |   |   |   |   |   |   |   |    | ●  | ●  |    |    |    |  | KL |
-| PayPal integracija |   |   |   |   |   |   |   |   |   |    |    | ●  | ●  |    |    |  | LJ |
-| Notifikacije |   |   |   |   |   |   |   |   |   |    |    |    | ●  | ●  |    |    | LJ |
-| Membership sustav i planovi (admin panel) |   |   |   |   |   |   |   |   |   |    |    |    | ●   | ●  |  |  | RK |
-| Kalendar i prikaz događaja |   |   |   |   |   |   |   |   |   |    |    |    |  ●  |  ●  |  |  | RK, JB |
-| Testiranje (unit + e2e) |   |   |   |   |   |   |   |   |   |    |    |    |  ●  |  ●  |   |   | KL |
-| Bug fixing |   |   |   |   |   |   |   |   |   |    |    |    | ●  | ●  | ●  | ●  | RK, LJ, KL |
-| Deploy konfiguracija |   |   |   |   |   |   |   |   |   |    |    |    |    |    |  ●  |   | RK, JB |
+| Inicijalizacija projekta (README) | +| + |   |   |   |   |   |   |   |    |    |    |    |    |    |    | RK, MM, RM |
+| Dokumentacija |   | + | + |   |   |  + |  + |   |   |    |    |    |  +  |  +  |  +  | +  | MM, LK, RM |
+| Dizajn UI/UX | | + | +  |   |   |   |   |   |   |    |    |    |    |    |    |    | LK |
+| Postavljanje baze i Supabase integracija |   |   | + | + |   |   |   |   |   |    |    |    |    |    |    |    | LJ |
+| Autentikacija |   |   |   | + | + |   |   |   |   |    |    |    |    |    |    |    | RK, JB |
+| Uloge korisnika (admin, organizator, korisnik) |   |   |   |   | + | + |   |   |   |    |    |    |    |    |  +   |  | RK |
+| Upravljanje profilom korisnika |   |   |   |   | + | + | + |   |   |    |    |    |    |    |   + |   | RK |
+| Kreiranje i uređivanje radionica |   |   |   |   |   | + | + | + |   |    |    |    |    |    |    |    | JB, RM, LJ |
+| Rezervacija radionica |   |   |   |   |   |   | + | + | + |    |    |    |    |    |    |    | RM, LJ |
+| Pregled i odobravanje prijava (admin) |   |   |   |   |   |   |   | + | + |    |    |    |    |    |    |    | LJ |
+| Frontend osnovne stranice i navigacija |   |   |   |   |   | + | + | + |   |    |    |    |    |    |    |  | RK, KL |
+| Forum i diskusije |   |   |   |   |   |   |   |   | + | +  |    |    |    |    |    |    | LJ |
+| WebShop |   |   |   |   |   |   |   |   |   | +  | +  |    |    |    |    |  | KL |
+| Filtriranje proizvoda |   |   |   |   |   |   |   |   |   |    | +  | +  |    |    |    |  | KL |
+| PayPal integracija |   |   |   |   |   |   |   |   |   |    |    | +  | +  |    |    |  | LJ |
+| Notifikacije |   |   |   |   |   |   |   |   |   |    |    |    | +  | +  |    |    | LJ |
+| Membership sustav i planovi (admin panel) |   |   |   |   |   |   |   |   |   |    |    |    | +   | +  |  |  | RK |
+| Kalendar i prikaz događaja |   |   |   |   |   |   |   |   |   |    |    |    |  +  |  +  |  |  | RK, JB |
+| Testiranje (unit + e2e) |   |   |   |   |   |   |   |   |   |    |    |    |  +  |  +  |   |   | KL |
+| Bug fixing |   |   |   |   |   |   |   |   |   |    |    |    | +  | +  | +  | +  | RK, LJ, KL |
+| Deploy konfiguracija |   |   |   |   |   |   |   |   |   |    |    |    |    |    |  +  |   | RK, JB |
 
 
 # Tablica aktivnosti
