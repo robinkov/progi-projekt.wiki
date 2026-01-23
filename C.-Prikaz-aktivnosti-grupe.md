@@ -124,7 +124,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Upute za puštanje u pogon      |    4     |  0.5    |    0,5    |    0     |   0   |    0    |    0     |
 | Dnevnik sastajanja             |    0     |  1    |    0    |    0     |   0   |    0    |    1     |
 | Zaključak i budući rad         |    0     |  1    |    0    |    0     |   0   |    0    |    0    |
-| Popis literature               |    0     |  0    |    0    |    0     |   0   |    0    |    0     |
+| Popis literature               |    0     |  0    |    0    |    0     |   0   |    0    |    0.5     |
 | Izrada početne stranice        |    8     |  0    |    0    |    0     |   0   |    0    |    1     |
 | Dizajn web stranica            |    0     |  6    |    9    |    0     |   0   |    0    |    0     |
 | Izrada baze podataka           |    0     |  0    |    0    |    2     |   0   |    0    |    0     |
