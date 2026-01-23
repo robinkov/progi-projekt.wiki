@@ -80,8 +80,8 @@
 | Autentikacija |   |   |   | ● | ● |   |   |   |   |    |    |    |    |    |    |    | RK, JB |
 | Uloge korisnika (admin, organizator, korisnik) |   |   |   |   | ● | ● |   |   |   |    |    |    |    |    |  ●   |  | RK |
 | Upravljanje profilom korisnika |   |   |   |   | ● | ● | ● |   |   |    |    |    |    |    |   ● |   | RK |
-| Kreiranje i uređivanje radionica |   |   |   |   |   | ● | ● | ● |   |    |    |    |    |    |    |    | JB, RM |
-| Rezervacija radionica |   |   |   |   |   |   | ● | ● | ● |    |    |    |    |    |    |    | RM |
+| Kreiranje i uređivanje radionica |   |   |   |   |   | ● | ● | ● |   |    |    |    |    |    |    |    | JB, RM, LJ |
+| Rezervacija radionica |   |   |   |   |   |   | ● | ● | ● |    |    |    |    |    |    |    | RM, LJ |
 | Pregled i odobravanje prijava (admin) |   |   |   |   |   |   |   | ● | ● |    |    |    |    |    |    |    | LJ |
 | Frontend osnovne stranice i navigacija |   |   |   |   |   | ● | ● | ● |   |    |    |    |    |    |    |  | RK, LK |
 | Forum i diskusije |   |   |   |   |   |   |   |   | ● | ●  |    |    |    |    |    |    | LJ |
@@ -90,7 +90,7 @@
 | PayPal integracija |   |   |   |   |   |   |   |   |   |    |    | ●  | ●  |    |    |  | LJ |
 | Notifikacije |   |   |   |   |   |   |   |   |   |    |    |    | ●  | ●  |    |    | LJ |
 | Membership sustav i planovi (admin panel) |   |   |   |   |   |   |   |   |   |    |    |    | ●   | ●  |  |  | RK |
-| Kalendar i prikaz događaja |   |   |   |   |   |   |   |   |   |    |    |    |  ●  |  ●  |  |  | RK |
+| Kalendar i prikaz događaja |   |   |   |   |   |   |   |   |   |    |    |    |  ●  |  ●  |  |  | RK, JB |
 | Testiranje (unit + e2e) |   |   |   |   |   |   |   |   |   |    |    |    |  ●  |  ●  |   |   | KL |
 | Bug fixing |   |   |   |   |   |   |   |   |   |    |    |    | ●  | ●  | ●  | ●  | RK, LJ, KL |
 | Deploy konfiguracija |   |   |   |   |   |   |   |   |   |    |    |    |    |    |  ●  |   | RK, JB |
