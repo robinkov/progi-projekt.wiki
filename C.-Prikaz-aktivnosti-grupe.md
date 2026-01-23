@@ -73,8 +73,8 @@
 
 | Aktivnost / Tjedan | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | Članovi |
 |-------------------|---|---|---|---|---|---|---|---|---|----|----|----|----|----|----|----|---------|
-| Inicijalizacija projekta (README) | ● | ● |   |   |   |   |   |   |   |    |    |    |    |    |    |    | RK, MM |
-| Dokumentacija |   | ● | ● |   |   |  ● |  ● |   |   |    |    |    |  ●  |  ●  |  ●  | ●  | MM, LK |
+| Inicijalizacija projekta (README) | ● | ● |   |   |   |   |   |   |   |    |    |    |    |    |    |    | RK, MM, RM |
+| Dokumentacija |   | ● | ● |   |   |  ● |  ● |   |   |    |    |    |  ●  |  ●  |  ●  | ●  | MM, LK, RM |
 | Dizajn UI/UX | | ● | ●  |   |   |   |   |   |   |    |    |    |    |    |    |    | LK |
 | Postavljanje baze i Supabase integracija |   |   | ● | ● |   |   |   |   |   |    |    |    |    |    |    |    | LJ |
 | Autentikacija |   |   |   | ● | ● |   |   |   |   |    |    |    |    |    |    |    | RK, JB |
