@@ -67,36 +67,34 @@
 - **LJ** – Lovre Jurjević (baza podataka, frontend)  
 - **RK** – Robin Kovačić (frontend)  
 - **LK** – Lucija Kozić (UI/UX dizajn, dokumentacija)  
-- **KL** – Leon Krivski (testiranje)
+- **KL** – Leon Krivski (testiranje, frontend)
 - **RM** – Roko Matek (backend)
 - **MM** – Marin Mikulčić (dokumentacija)
 
 | Aktivnost / Tjedan | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | Članovi |
 |-------------------|---|---|---|---|---|---|---|---|---|----|----|----|----|----|----|----|---------|
-| Analiza zahtjeva i ideje | ● | ● |   |   |   |   |   |   |   |    |    |    |    |    |    |    | MM, RK |
-| Definicija funkcionalnosti i user storyja |   | ● | ● |   |   |   |   |   |   |    |    |    |    |    |    |    | MM |
-| Dizajn sustava (UML, arhitektura) |   |   | ● | ● |   |   |   |   |   |    |    |    |    |    |    |    | MM |
-| Dizajn UI/UX (Figma prototip) |   | ● | ● |   |   |   |   |   |   |    |    |    |    |    |    |    | LK |
-| Upravljanje korisničkim profilom |   |   |   |   | ● | ● |   |   |   |    |    |    |    |    |    |    | RK |
-| Uloge korisnika (admin/organizator/polaznik) |   |   |   |   | ● | ● | ● |   |   |    |    |    |    |    |    |    | RK, LJ |
-| Postavljanje baze (Supabase) |   |   |   | ● | ● |   |   |   |   |    |    |    |    |    |    |    | LJ |
-| Autentikacija korisnika |   |   |   |   | ● | ● |   |   |   |    |    |    |    |    |    |    | RK, JB, LJ |
-| Upravljanje terminima radionica |   |   |   |   |   | ● | ● | ● |   |    |    |    |    |    |    |    | JB, RM |
-| Frontend – osnovne stranice |   |   |   |   |   | ● | ● |   |   |    |    |    |    |    |    |    | RK |
-| Backend – radionice i rezervacije |   |   |   |   |   | ● | ● | ● |   |    |    |    |    |    |    |    | JB, RM |
-| Integracija frontend-backend |   |   |   |   |   |   | ● | ● | ● |    |    |    |    |    |    |    | RK, JB |
-| Pretraga i filtriranje radionica |   |   |   |   |   |   |   | ● | ● |    |    |    |    |    |    |    | RK |
-| Upload slika proizvoda i radionica |   |   |   |   |   |   |   | ● | ● |    |    |    |    |    |    |    | LJ |
-| WebShop (proizvodi) |   |   |   |   |   |   |   |   | ● | ●  |    |    |    |    |    |    | LD, NK |
-| Plaćanje |   |   |   |   |   |   |   |   |   |    | ●  | ●  |    |    |    |    | LJ, JB |
-| Notifikacije |   |   |   |   |   |   |   |   | ● | ●  |    |    |    |    |    |    | RK, RM |
-| Administratorski panel |   |   |   |   |   |   |   |   |   | ●  | ●  |    |    |    |    |    | RK |
-| Sigurnost i validacija podataka |   |   |   |   |   |   |   |   |   |    | ●  | ●  |    |    |    |    | JB, LJ, KL |
-| Testiranje funkcionalnosti |   |   |   |   |   |   |   |   |   | ●  | ●  |    |    |    |    |    | KL |
-| Bug fixing i optimizacija |   |   |   |   |   |   |   |   |   |    | ●  | ●  |    |    |    |    | KL, RK |
-| Deploy aplikacije |   |   |   |   |   |   |   |   |   |    |    |    | ●  | ●  |    |    | RK, JB |
-| Pisanje dokumentacije |   |   |   |   |   | ● | ● |   |   |    | ●  | ●  |    |    |    |    | MM, LK |
-| Finalna prezentacija i demo |   |   |   |   |   |   |   |   |   |    |    |    |    |    | ●  | ●  | LK, RK, MM |
+| Inicijalizacija projekta (README) | ● | ● |   |   |   |   |   |   |   |    |    |    |    |    |    |    | RK, MM |
+| Dokumentacija |   | ● | ● |   |   |  ● |  ● |   |   |    |    |    |  ●  |  ●  |  ●  | ●  | MM, LK |
+| Dizajn UI/UX | | ● | ●  |   |   |   |   |   |   |    |    |    |    |    |    |    | LK |
+| Postavljanje baze i Supabase integracija |   |   | ● | ● |   |   |   |   |   |    |    |    |    |    |    |    | LJ |
+| Autentikacija |   |   |   | ● | ● |   |   |   |   |    |    |    |    |    |    |    | RK, JB |
+| Uloge korisnika (admin, organizator, korisnik) |   |   |   |   | ● | ● |   |   |   |    |    |    |    |    |  ●   |  | RK, KL |
+| Upravljanje profilom korisnika |   |   |   |   | ● | ● | ● |   |   |    |    |    |    |    |   ● |   | RK |
+| Kreiranje i uređivanje radionica |   |   |   |   |   | ● | ● | ● |   |    |    |    |    |    |    |    | JB, RM |
+| Rezervacija radionica |   |   |   |   |   |   | ● | ● | ● |    |    |    |    |    |    |    | RM |
+| Pregled i odobravanje prijava (admin) |   |   |   |   |   |   |   | ● | ● |    |    |    |    |    |    |    | KL |
+| Frontend osnovne stranice i navigacija |   |   |   |   |   | ● | ● | ● |   |    |    |    |    |    |    |  | RK |
+| Forum i diskusije |   |   |   |   |   |   |   |   | ● | ●  |    |    |    |    |    |    | LJ |
+| WebShop |   |   |   |   |   |   |   |   |   | ●  | ●  |    |    |    |    |  | KL |
+| Filtriranje proizvoda |   |   |   |   |   |   |   |   |   |    | ●  | ●  |    |    |    |  | KL |
+| PayPal integracija |   |   |   |   |   |   |   |   |   |    |    | ●  | ●  |    |    |  | KL |
+| Notifikacije |   |   |   |   |   |   |   |   |   |    |    |    | ●  | ●  |    |    | LJ |
+| Membership sustav i planovi (admin panel) |   |   |   |   |   |   |   |   |   |    |    |    | ●   | ●  |  |  | RK |
+| Kalendar i prikaz događaja |   |   |   |   |   |   |   |   |   |    |    |    |  ●  |  ●  |  |  | RK |
+| Testiranje (unit + e2e) |   |   |   |   |   |   |   |   |   |    |    |    |    |    | ●  | ●  | KL |
+| Bug fixing |   |   |   |   |   |   |   |   |   |    |    |    | ●  | ●  | ●  | ●  | RK, KL |
+| Deploy konfiguracija |   |   |   |   |   |   |   |   |   |    |    |    |    |    |  ●  |   | RK, JB |
+
 
 # Tablica aktivnosti
 
