@@ -135,10 +135,8 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Izrada prezentacije projekta   |    0     |  3    |    0,5    |    0     |   0   |    0    |    0     |
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+<img width="865" height="886" alt="image" src="https://github.com/user-attachments/assets/679556c9-1d25-415a-9ea5-1a38300af027" />
+
 
 # Kjučni izazovi i rješenja
 
